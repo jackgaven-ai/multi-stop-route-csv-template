@@ -1,0 +1,11 @@
+stop_name,address,time_window,service_minutes,priority,notes
+Depot Start,500 E 4th St Austin TX 78701,08:00-08:30,5,high,Load morning crates
+Oak Street Cafe,1200 S Congress Ave Austin TX 78704,08:30-10:00,10,high,Side alley delivery
+Barton Hardware,1801 Barton Springs Rd Austin TX 78704,09:00-12:00,15,normal,Ask for Mike at dock
+Zilker Florist,2100 Lamar Blvd Austin TX 78704,10:00-13:00,8,normal,Keep upright
+Mueller Market,1900 Aldrich St Austin TX 78723,11:00-14:00,12,normal,Check in at receiving
+Eastside Bakery,2500 E Cesar Chavez St Austin TX 78702,11:30-14:30,10,high,Cold pack required
+Domain Supply Co,11410 Century Oaks Terrace Austin TX 78758,13:00-16:00,15,normal,Suite 120 loading bay
+Hyde Park Books,4115 Guadalupe St Austin TX 78751,13:30-16:30,8,normal,Ring side bell
+Sunset Clinic,5201 Brodie Ln Austin TX 78745,14:00-17:00,10,high,Signature required
+Return Depot,500 E 4th St Austin TX 78701,17:00-18:00,5,normal,Unload empty totes
